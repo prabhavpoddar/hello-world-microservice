@@ -9,7 +9,7 @@ public class Hello_World {
     public static void main(String[] args) throws IOException {
 
         HttpServer server = HttpServer.create(
-            new InetSocketAddress("0.0.0.0", 8080), 0
+            new InetSocketAddress("0.0.0.0", 3000), 0
         );
 
         server.createContext("/", (HttpExchange exchange) -> {
@@ -24,6 +24,6 @@ public class Hello_World {
 
         server.start();
 
-        System.out.println("Java HTTP Server started on port 8080");
+        System.out.println("Java HTTP Server started on port 3000");
     }
 }
