@@ -17,6 +17,10 @@ stages:
 build_and_push:
   stage: build
 
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "web" && $IMAGE_TAG'
+    - when: never
+
   script:
     - |
       if [ -z "$IMAGE_TAG" ]; then
