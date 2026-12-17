@@ -14,7 +14,7 @@ public class Hello_World {
 
         server.createContext("/", (HttpExchange exchange) -> {
 
-            String response = "Hello World Version: 1.1.2";
+            String response = "Hello World Version: 1.1.1";
 
             exchange.sendResponseHeaders(200, response.getBytes().length);
 
